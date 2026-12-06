@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **ncsender-unit-input 0.1.9:** the -/+ buttons are named after their field for screen readers ("Increase Blade offset (mm)"), a touch that turns into a scroll no longer steps, and a press that changes nothing doesn't save.
+
 ## 0.1.10: Two balanced columns, steppers and toggles
 
 - **Landscape fits the window again:** the settings flow into two balanced columns of cards beside the preview (also on a tall 1080 px wide screen), so nothing scrolls at 1920 x 1080.
